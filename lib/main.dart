@@ -1,6 +1,6 @@
 import 'package:evently_app/Theme/app_theme.dart';
 import 'package:evently_app/auth/login/login_screen.dart';
-import 'package:evently_app/auth/regester/regester.dart';
+import 'package:evently_app/auth/register/register_screen.dart';
 import 'package:flutter/material.dart';
 
 void main() {
@@ -21,7 +21,7 @@ class MyApp extends StatelessWidget {
       themeMode: ThemeMode.system,
       routes: {
         LoginScreen.routeName:(context) => LoginScreen(),
-         Regiester.routeName:(context) => Regiester(),
+         RegisterScreen.routeName:(context) => RegisterScreen(),
       },
       initialRoute: LoginScreen.routeName,
       // home: ,
